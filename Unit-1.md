@@ -130,8 +130,6 @@ printf("%3.2f\n", x)  ->  3表示转换之后值的宽度，即输出字符串�
   * 将一个程序的输出重定向为另一个程序的输入叫做管道 `% java RandomSeq 100 100.0 200.0 | java Average`  
 它突破了我们能够处理的输入输出流的长度限制，操作系统可能会先运行RandomSeq并产生那个一些输出，然后再运行Average来消耗这些输出，或者它也可以先运行Average直到她需要一些输入再运行RandomSeq来产生一些输出，我们不需要知道这里面的细节。 
 
-
-
 ## 运算符
 ### 符号  
 -- 5 / 3 = 1  
@@ -157,6 +155,9 @@ isPrime(int x) 素数
 sqrt(double N) 平方根  
 hypotenuse(double a, double b) 三角形的斜边  
 H(int N) 调和级数  
+
+## 二分查找
+
 
 
 
