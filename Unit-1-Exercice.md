@@ -29,4 +29,28 @@ public static void main(String[] args)
 7. 1.1.10 下面这段代码有什么问题？  
 `int[] a; for (int i = 0; i < 10; i++) a[i] = i * i; `  
   
-8.  
+8.  二维数组size 行 `int lenY = a.length;` 列 `int lenX = a[0].length;`  
+  
+9. 1.1.12 以下代码段会打印出什么结果？
+```ruby 
+int[] a = new int[10]; 
+for (int i = 0; i < 10; i++)   
+  a[i] = 9 - i; 
+for (int i = 0; i < 10; i++)   
+  a[i] = a[a[i]]; 
+for (int i = 0; i < 10; i++)
+  System.out.println(a[i]); 
+```
+  
+10. Java 可以直接接受数组为参数，也可以直接返回数组，如
+```ruby
+public static int[] Ex15(int[] a, int M)
+    {
+        int size = 0;
+        if (M > a.length) size = a.length;
+        else size = M;
+        int[] b = new int[size];
+        for(int i = 0; i < size; i++) b[i] = a[i];
+        return b;
+    }   // ok
+```
