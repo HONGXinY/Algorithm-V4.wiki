@@ -17,5 +17,16 @@ public static void main(String[] args)
 ```  
 `java Answer01_15 1 3 4 5   // 运行输出not equal`
 
-
+3. 不能三连等，即a == b == c，要改成a == b && b == c  
   
+4. 用完Scanner 要记得s.close();
+  
+5. 想要打出"Average is %.5f\n", avg 这种效果（文字加变量），只能用printf  
+整数 %d  
+  
+6. String想要什么也不加的初始化不是null 而是`String s = "";`  
+  
+7. 1.1.10 下面这段代码有什么问题？  
+`int[] a; for (int i = 0; i < 10; i++) a[i] = i * i; `  
+  
+8.  
