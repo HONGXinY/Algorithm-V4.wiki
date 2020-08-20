@@ -53,4 +53,6 @@ public static int[] Ex15(int[] a, int M)
         for(int i = 0; i < size; i++) b[i] = a[i];
         return b;
     }   // ok
-```
+```  
+  
+11. Java里面求对数 double x = Math.log(5)，即求x = ln(5)
