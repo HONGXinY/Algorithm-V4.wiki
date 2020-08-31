@@ -157,10 +157,31 @@ hypotenuse(double a, double b) 三角形的斜边
 H(int N) 调和级数  
 
 ## 二分查找
-
-
-
-
+```ruby
+public class BinarySearch
+{
+  public static int rank(int key, int[] a)
+  {
+    int lo = 0;
+    int hi = a.length - 1;
+    while (lo <= hi)
+    {
+        int mid = lo + (hi - lo) / 2;
+        if (key < a[mid]) hi = mid - 1;
+        else if (key > a[mid]) lo = mid + 1;
+        else return mid;
+    }
+    return -1;
+  }
+```
+  
+  
+  # 1.2数据抽象
+1.2.1 使用抽象数据类型  
+1.2.2 抽象数据类型举例  
+1.2.3 抽象数据类型的实现  
+1.2.4 更多抽象数据类型的实现  
+1.2.5 数据类型的设计  
 
 
 
